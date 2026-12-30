@@ -32,3 +32,11 @@ Designed and prototyped a personalized interactive display using an Arduino Nano
 
 ## Objective
 Develop practical experience in electrical engineering and embedded systems by taking a project from initial concept through prototyping, manufacturing, and final assembly.
+
+## Electrical Wiring Diagram
+
+![Electrical wiring diagram](Wiring_Diagram.png)
+
+The OLED communicates with the Arduino Nano using SPI.
+The pushbutton uses an internal pull-up resistor, with
+falling-edge detection triggering screen transitions.
