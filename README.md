@@ -40,3 +40,36 @@ Develop practical experience in electrical engineering and embedded systems by t
 The OLED communicates with the Arduino Nano using SPI.
 The pushbutton uses an internal pull-up resistor, with
 falling-edge detection triggering screen transitions.
+
+## Bill of Materials
+
+| Component | Specification | Quantity |
+|---|---|---:|
+| Microcontroller | Arduino Nano, ATmega328P | 1 |
+| OLED display | SH1106, 1.3-inch, 128 × 64, SPI | 1 |
+| Pushbutton | 14 mm, normally open, momentary | 1 |
+| Prototyping board | Adafruit Perma-Proto, quarter-size | 1 |
+| Female socket headers | 15-pin, 2.54 mm pitch | 2 |
+| Jumper wires | Male-to-female | 7 |
+| Stranded wire | 22 AWG | As needed |
+| Brass standoffs | M2.5 | As needed |
+| Mounting hardware | M2.5 screws and nuts | As needed |
+| Custom mounting plates | 220 × 200 × 3 mm, 3D printed | 2 |
+| USB cable | Microcontroller power and programming | 1 |
+
+## Engineering Design Decisions
+
+### Mechanical Design
+Designed two custom heart-shaped mounting plates in Tinkercad, incorporating measured component dimensions, mounting holes, wiring openings, and manufacturing clearances.
+
+### Microcontroller Mounting
+Identified interference between the Arduino Nano and the perfboard mounting screws. Selected female socket headers to elevate the microcontroller, provide clearance, and allow removal for maintenance.
+
+### Button Input
+Utilized the Arduino's internal pull-up resistor to eliminate the need for an external resistor. Implemented falling-edge detection to register one screen transition per button press.
+
+### Prototyping
+Validated OLED communication and button input functionality on a breadboard before beginning permanent circuit assembly.
+
+### Memory Optimization
+Simplified display animations and limited the number of screens and fonts to accommodate the microcontroller's memory constraints.
